@@ -27,7 +27,7 @@
   // Never send form field values, names, emails, or watch-specific messages to Analytics.
   document.addEventListener('spark:lead-success',function(event){
     var type=event.detail&&event.detail.type||'website_inquiry';
-    if (!['Inventory Inquiry','Watch Purchase Offer','Find a Watch Request'].includes(type)) type='website_inquiry';
+    if (!['Inventory Inquiry','Watch Purchase Offer','Find a Watch Request','Contact Inquiry'].includes(type)) type='website_inquiry';
     window.gtag('event','generate_lead',{lead_type:type,form_page:window.location.pathname});
   });
   document.querySelectorAll('form[action*="formspree.io"]').forEach(function(form){
