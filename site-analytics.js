@@ -1,13 +1,10 @@
-/* Spark & Co. Timepieces — analytics configuration.
- * To enable Google Analytics 4, replace the empty value with your own
- * GA4 Measurement ID (format: G-XXXXXXXXXX).
- * No third-party analytics script is requested while this is blank.
- * Search Console verification uses the separate Google-supplied HTML meta tag
- * or DNS TXT record; see GOOGLE-SETUP.md.
+/* Spark & Co. Timepieces — Google Analytics 4.
+ * Measurement ID supplied by website owner: G-P3B32642W0
+ * Google Search Console verification is separate; see GOOGLE-SETUP.md.
  */
 (function(){
   'use strict';
-  var measurementId = ''; // Enter the real GA4 Measurement ID here
+  var measurementId = 'G-P3B32642W0';
   if (!/^G-[A-Z0-9]+$/i.test(measurementId)) return;
   window.dataLayer=window.dataLayer||[];
   window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
