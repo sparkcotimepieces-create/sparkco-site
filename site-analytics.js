@@ -17,7 +17,9 @@
   document.addEventListener('click',function(e){
     var a=e.target.closest('a');
     if(!a)return;
-    if(a.href.startsWith('sms:')||a.href.startsWith('tel:')){
+    if(a.hostname==='wa.me'&&a.pathname==='/17038890333'){
+      window.gtag('event','contact_click',{method:'whatsapp'});
+    }else if(a.href.startsWith('sms:')||a.href.startsWith('tel:')){
       window.gtag('event','contact_click',{method:a.protocol.replace(':','')});
     }else if(a.getAttribute('href')&&a.getAttribute('href').startsWith('inquire.html')){
       window.gtag('event','watch_inquiry_open');
