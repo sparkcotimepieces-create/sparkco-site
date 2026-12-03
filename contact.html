@@ -55,13 +55,46 @@ footer{margin-top:26px;padding:36px 0 56px;border-top:1px solid rgba(255,255,255
 .google-review-caption{margin-top:14px;font-size:12px;color:#a99c84}
 @media(max-width:720px){.google-reviews-actions{flex-direction:column}.google-reviews-actions a{width:100%}}
 
+
+/* Verified Google reviews gallery */
+.google-reviews-subtitle{margin-top:8px;max-width:510px;color:var(--muted);line-height:1.65}
+.google-rating-summary{display:flex;align-items:center;gap:15px;padding:10px 15px;border:1px solid rgba(209,169,63,.28);border-radius:15px;background:rgba(209,169,63,.06)}
+.google-rating-summary>strong{font-size:43px;line-height:1;color:#f2ddb0;font-family:"Cormorant Garamond",serif}
+.google-rating-summary>div{display:flex;flex-direction:column;gap:3px}
+.google-rating-summary small{font-size:12px;color:var(--muted)}
+.google-stars{color:#e6b954;letter-spacing:2px;font-size:18px;white-space:nowrap}
+.google-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:27px}
+.google-review-card{border:1px solid rgba(209,169,63,.17);background:linear-gradient(150deg,#201c17,#121212);border-radius:19px;padding:23px;display:flex;flex-direction:column;gap:17px;min-width:0}
+.google-review-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.google-review-source{color:var(--muted);font-size:11px;letter-spacing:.04em}
+.google-review-card blockquote{margin:0;font-size:16px;line-height:1.75;color:#f1e9dd;flex:1;border:0;padding:0}
+.google-review-byline{display:flex;align-items:center;gap:11px}
+.review-avatar{width:39px;height:39px;flex:0 0 39px;border:1px solid rgba(209,169,63,.4);background:#2c271f;border-radius:50%;display:grid;place-items:center;color:#e6c87e;font-weight:700;font-size:12px}
+.google-review-byline>span:last-child{display:flex;flex-direction:column;gap:2px}
+.google-review-byline strong{font-size:13px;color:#fff}
+.google-review-byline small{font-size:11px;color:var(--muted)}
+@media(max-width:730px){.google-review-grid{grid-template-columns:1fr}.google-rating-summary{width:max-content;max-width:100%}.google-review-card{padding:19px}.google-review-card blockquote{font-size:15px}}
 </style></head><body>
 <div class="topbar"><div class="wrap nav"><a class="brand" href="index.html"><img src="logo.jpeg" alt="Spark &amp; Co. Timepieces logo"><div class="brand-text">SPARK &amp; CO.<br>TIMEPIECES</div></a><div class="nav-links"><a href="about.html">About</a><a href="inventory.html">Inventory</a><a href="sold.html">Sold Watches</a><a href="consignment.html">Consignment</a><a href="find-watch.html">Find a Watch</a><a href="services.html">Services</a><a href="sell.html">Sell Yours</a><a href="contact.html">Contact</a><a class="btn-outline" href="sms:7038890333">Text Us</a></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button></div><div class="mobile-menu" id="mobileMenu"><div class="mobile-menu-inner"><a href="about.html">About</a><a href="inventory.html">Inventory</a><a href="sold.html">Sold Watches</a><a href="consignment.html">Consignment</a><a href="find-watch.html">Find a Watch</a><a href="services.html">Services</a><a href="sell.html">Sell Yours</a><a href="contact.html">Contact</a><a href="blog-sell-watch-safely.html">Sell Watch Guide</a><a href="blog-best-luxury-watches-2026.html">Watch Guide 2026</a><a href="sms:7038890333">Text Us</a></div></div></div>
 <main>
 <section class="page-hero"><div class="wrap page-intro"><div class="eyebrow">Contact</div><h1>Need help buying, selling, consigning, or sourcing?</h1><p>Reach out by text or email for a faster, more personal response.</p></div></section>
 <section><div class="wrap grid-2"><div class="panel"><div class="eyebrow">Direct contact</div><h2>Speak with us directly</h2><p>Whether you are inquiring on inventory, consigning a watch, or asking us to help source a piece, we keep the process direct and professional.</p><div class="card-actions"><a class="btn" href="sms:7038890333">Text Us</a><a class="pill" href="mailto:sparkcotimepieces@gmail.com">sparkcotimepieces@gmail.com</a></div></div><div class="panel"><div class="eyebrow">Quick links</div><h2>Choose your next step</h2><div class="card-actions"><a class="btn-outline" href="inventory.html">Browse Inventory</a><a class="btn-outline" href="sell.html">Sell Your Watch</a><a class="btn-outline" href="consignment.html">Consignment</a><a class="btn-outline" href="find-watch.html">Find a Watch</a></div></div></div></section>
 
-<section id="google-reviews" class="google-reviews-section" aria-labelledby="google-reviews-title"><div class="wrap"><div class="google-reviews-panel"><div class="eyebrow">Customer feedback</div><div class="google-reviews-heading"><div><h2 id="google-reviews-title">Customer Reviews on Google</h2></div><div class="google-reviews-icon" aria-hidden="true">G</div></div><p class="google-reviews-intro">Trust matters when buying or selling a luxury timepiece. Explore customer feedback about Spark &amp; Co. Timepieces on Google, and share your experience if you've worked with us.</p><div class="google-reviews-actions"><a class="btn" href="https://g.page/r/CfddAsZLIaCNEBM" target="_blank" rel="noopener noreferrer" aria-label="Visit Spark and Co Timepieces on Google">Visit Our Google Profile ↗</a><a class="btn-outline" href="https://g.page/r/CfddAsZLIaCNEBM/review" target="_blank" rel="noopener noreferrer" aria-label="Write a review for Spark and Co Timepieces on Google">Leave a Google Review ↗</a></div><p class="google-review-caption">Customer ratings and review content are maintained on Google.</p></div></div></section>
+<section id="google-reviews" class="google-reviews-section" aria-labelledby="google-reviews-title">
+  <div class="wrap"><div class="google-reviews-panel">
+    <div class="eyebrow">Verified customer feedback</div>
+    <div class="google-reviews-heading">
+      <div><h2 id="google-reviews-title">What Our Clients Say</h2><p class="google-reviews-subtitle">Real experiences from clients who bought or sold watches with Spark &amp; Co. Timepieces.</p></div>
+      <div class="google-rating-summary" aria-label="5.0 out of 5 from 3 Google reviews, as of December 3, 2026"><strong>5.0</strong><div><span class="google-stars" aria-label="Five out of five stars">★★★★★</span><small>3 Google reviews</small></div></div>
+    </div>
+    <div class="google-review-grid">
+      <article class="google-review-card"><div class="google-review-card-top"><span class="google-stars" aria-label="5 stars">★★★★★</span><span class="google-review-source">Google review</span></div><blockquote>“Great experience with Spark &amp; Co. Love my new Rolex Sub. Honest, trustworthy, and overall just a great guy to deal with. Highly recommend.”</blockquote><div class="google-review-byline"><span class="review-avatar" aria-hidden="true">NT</span><span><strong>Nathan Tolliver</strong><small>Verified Google reviewer</small></span></div></article>
+      <article class="google-review-card"><div class="google-review-card-top"><span class="google-stars" aria-label="5 stars">★★★★★</span><span class="google-review-source">Google review</span></div><blockquote>“Spark &amp; Co bought a watch from me and the experience couldn't have been smoother. Great communication and quick payment. Thanks so much!”</blockquote><div class="google-review-byline"><span class="review-avatar" aria-hidden="true">MH</span><span><strong>Michael Holland</strong><small>Google Local Guide</small></span></div></article>
+    </div>
+    <div class="google-reviews-actions"><a class="btn" href="https://g.page/r/CfddAsZLIaCNEBM" target="_blank" rel="noopener noreferrer">See All Reviews on Google ↗</a><a class="btn-outline" href="https://g.page/r/CfddAsZLIaCNEBM/review" target="_blank" rel="noopener noreferrer">Write a Google Review ↗</a></div>
+    <p class="google-review-caption">Rating and review count captured December 3, 2026. See Google for current feedback.</p>
+  </div></div>
+</section>
 </main>
 <footer><div class="wrap footer-row"><div>© <span id="year"></span> Spark &amp; Co. Timepieces. All rights reserved.</div><div class="footer-links"><a href="mailto:sparkcotimepieces@gmail.com">sparkcotimepieces@gmail.com</a><a href="sms:7038890333">703-889-0333</a></div></div></footer>
 <script>
