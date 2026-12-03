@@ -25,3 +25,20 @@ If Google provides the alternative URL-prefix HTML verification tag, it can be i
 - `form_submit_attempt` when a form submission is attempted (not a confirmed successful inquiry)
 
 Important: This site does NOT yet have a working Google Analytics connection or Search Console ownership verification until these owner-specific setup steps are completed. A blank measurement ID sends no analytics data.
+
+
+## Verified lead tracking (December 2026)
+The website now dispatches a `spark:lead-success` browser event only after a successful HTTP response from Formspree for:
+- watch-specific product inquiries
+- Sell Your Watch requests
+- Find a Watch requests
+
+The Google Analytics loader translates this into the GA4 recommended `generate_lead` event. It includes only the form category and page path, not submitted names, emails, prices, messages, or watch details. The older `form_submit_attempt` event remains available separately, but should not be considered an actual lead.
+
+**To report leads as a GA4 key event:**
+1. Open Google Analytics → Admin → Data display → Events.
+2. When `generate_lead` appears (after a real successful submission), enable **Mark as key event**. Alternatively use the property’s New key event control to add the event name in advance.
+3. Check Reports → Realtime during a normal test inquiry. Realtime may take a little while to display the event.
+4. Check your Formspree dashboard and notification inbox to confirm the actual message was received. Google Analytics showing a lead does not replace confirming delivery.
+
+Formspree notifications, domain restrictions and file uploads are controlled through the account's own settings and plan. These cannot be independently activated through this GitHub website repository.
