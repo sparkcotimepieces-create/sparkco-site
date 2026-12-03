@@ -54,6 +54,35 @@ footer{margin-top:26px;padding:36px 0 56px;border-top:1px solid rgba(255,255,255
   object-fit: cover;
 }
 
+
+/* Refined watch catalog: compact, consistent editorial cards */
+:root{--catalog-gap:22px}
+section:has(> .wrap.watch-grid){padding-top:24px;padding-bottom:48px}
+.wrap.watch-grid{max-width:1320px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:var(--catalog-gap)}
+.watch-card{min-width:0;height:100%;border-radius:18px;border:1px solid rgba(209,169,63,.17);box-shadow:0 12px 36px rgba(0,0,0,.25);background:linear-gradient(155deg,#151515,#0a0a0a);transition:transform .2s ease,border-color .2s ease}
+.watch-card:hover{transform:translateY(-3px);border-color:rgba(209,169,63,.36)}
+.watch-card .product-gallery{display:flex;flex-direction:column;gap:9px;padding:12px 12px 0;min-width:0}
+.watch-card .main-image{height:250px;border-radius:12px;background:#111;cursor:zoom-in}
+.watch-card .main-image img{width:100%;height:100%;object-fit:contain}
+.watch-card .photo{height:262px;background:#111;overflow:hidden}
+.watch-card .photo img{width:100%;height:100%;object-fit:contain}
+.watch-card .thumb-row{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding:1px 1px 7px;scrollbar-width:thin;scrollbar-color:rgba(209,169,63,.42) transparent}
+.watch-card .thumb{width:54px;height:54px;flex:0 0 54px;border-radius:9px}
+.watch-card .thumb img{width:100%;height:100%;object-fit:cover}
+.watch-card .info{padding:17px 18px 19px;gap:11px}
+.watch-card .info-top{gap:8px;min-height:0}
+.watch-card h3{font-size:clamp(21px,2vw,25px);line-height:1.16}
+.watch-card .meta{font-size:12.5px;line-height:1.68;color:#c2b9ab}
+.watch-card .tag{font-size:10px;letter-spacing:.13em;min-height:24px;align-self:flex-start}
+.watch-card .price{font-size:30px;line-height:1.08;margin-top:auto}
+.watch-card .card-actions{margin-top:1px}
+.watch-card .card-actions .btn{min-height:39px;font-size:12px;padding:0 17px}
+.page-hero{padding-top:55px;padding-bottom:14px}
+.page-hero .page-intro>p{max-width:720px}
+@media (max-width:1130px){.wrap.watch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.watch-card .main-image{height:270px}}
+@media (max-width:720px){.wrap.watch-grid{grid-template-columns:1fr;max-width:500px;gap:18px}.watch-card .main-image{height:270px}.watch-card .photo{height:280px}.watch-card .thumb{width:57px;height:57px;flex-basis:57px}.watch-card .info{padding:18px}.page-hero{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){.watch-card{transition:none}.watch-card:hover{transform:none}}
+
 </style></head><body>
 <div class="topbar"><div class="wrap nav"><a class="brand" href="index.html"><img src="logo.jpeg" alt="Spark &amp; Co. Timepieces logo"><div class="brand-text">SPARK &amp; CO.<br>TIMEPIECES</div></a><div class="nav-links"><a href="about.html">About</a><a href="inventory.html">Inventory</a><a href="sold.html">Sold Watches</a><a href="consignment.html">Consignment</a><a href="find-watch.html">Find a Watch</a><a href="services.html">Services</a><a href="sell.html">Sell Yours</a><a href="contact.html">Contact</a><a class="btn-outline" href="sms:7038890333">Text Us</a></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button></div><div class="mobile-menu" id="mobileMenu"><div class="mobile-menu-inner"><a href="about.html">About</a><a href="inventory.html">Inventory</a><a href="sold.html">Sold Watches</a><a href="consignment.html">Consignment</a><a href="find-watch.html">Find a Watch</a><a href="services.html">Services</a><a href="sell.html">Sell Yours</a><a href="contact.html">Contact</a><a href="blog-sell-watch-safely.html">Sell Watch Guide</a><a href="blog-best-luxury-watches-2026.html">Watch Guide 2026</a><a href="sms:7038890333">Text Us</a></div></div></div>
 <main>
